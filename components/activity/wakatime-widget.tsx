@@ -42,7 +42,7 @@ export async function WakatimeWidget() {
           <Activity className="text-neon" size={24} />
           <div>
             <h3 className="font-display text-xl tracking-tight">Coding Activity</h3>
-            <p className="text-[11px] font-mono text-muted">860+ hrs since May 18, 2025</p>
+            <p className="text-[11px] font-mono text-muted">900+ hrs since May 18, 2025</p>
           </div>
         </div>
         <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-muted bg-surface-2 border border-border px-3 py-1.5 rounded-full">
@@ -66,7 +66,7 @@ export async function WakatimeWidget() {
           </div>
         ))}
       </div>
-      <p className="mt-8 text-xs text-muted text-center">860+ total hours logged · Powered by WakaTime</p>
+      <p className="mt-8 text-xs text-muted text-center">900+ total hours logged · Powered by WakaTime</p>
     </div>
   )
 }

@@ -31,7 +31,7 @@ export function GithubWidget() {
         </div>
         <div className="rounded-xl border border-border/50 bg-surface-2 p-4 text-center sm:p-5">
           <p className="text-xs uppercase tracking-widest text-muted">Profile Views</p>
-          <p className="mt-2 font-display text-3xl font-light text-foreground sm:text-4xl">4,500+</p>
+          <p className="mt-2 font-display text-3xl font-light text-foreground sm:text-4xl">5,000+</p>
         </div>
       </div>
 
