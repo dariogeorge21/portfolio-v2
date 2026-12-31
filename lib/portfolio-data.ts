@@ -157,7 +157,7 @@ export const timeline: TimelineItem[] = [
 ]
 
 export const stats = [
-  { value: "4,000+", label: "Commits (2026)" },
+  { value: "3,600+", label: "Commits (2026)" },
   { value: "190+", label: "Repositories" },
   { value: "75", label: "GitHub Followers" },
   { value: "900+ hrs", label: "WakaTime Coding" },
